@@ -12,7 +12,8 @@ The project was completed and approved as part o
 my Data Analytics Internship.
 ## Dashboard Preview
 
-![Olist E-Commerce Dashboard](Olist_Dashboard.png.png)
+<img width="1117" height="791" alt="Olist_Dashboard png" src="https://github.com/user-attachments/assets/bd4795a1-63d7-426e-8484-29398a76e86c" />
+
 
 The Excel dashboard presents five key performance
 indicators and eleven analytical charts covering
