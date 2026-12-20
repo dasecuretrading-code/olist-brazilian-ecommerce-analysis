@@ -10,6 +10,13 @@ efficiency and customer satisfaction.
 
 The project was completed and approved as part o
 my Data Analytics Internship.
+## Dashboard Preview
+
+![Olist E-Commerce Dashboard](Olist_Dashboard.png.png)
+
+The Excel dashboard presents five key performance
+indicators and eleven analytical charts covering
+sales, customers, payments and delivery performance.
 
 ## Business Objectives
 
